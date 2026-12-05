@@ -8,10 +8,6 @@ Psychological Ethics of the Fourth Century B.C. (Dhamma-Saṅgaṇi), Pali Text
 Society Translation Series No. 41, 1900,
 https://archive.org/details/buddhistmanualof00davirich
 
-Iterate on search function
-
-Die Gewichtung
-
 Table IX, p. 152
 
 Table X, p. 155
