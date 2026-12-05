@@ -23,7 +23,7 @@ Nothing is duplicated into the code.
   names. Clicking a node runs a 2-step breadth-first search over an undirected
   adjacency map. That search skips hops back to the same type, and only edges
   between consecutive steps are lit. Pan and zoom only rewrite the `viewBox`,
-  at most once per frame. A three.js view shows the same selection in 3D.
+  at most once per frame.
 
 ### Navigation keys
 
